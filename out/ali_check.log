@@ -1,0 +1,36 @@
+Genes up in Day-0 bots vs progenitors (FDR<.05, lFC>1): 5443 
+  ...of which also up in ALI vs progenitors: 3116 (57%)
+Genes down in Day-0 bots vs progenitors: 3528  ...also down in ALI: 2009 (57%)
+Correlation of logFC (D0 vs Prog) with (ALI vs Prog), all genes: r = 0.7 
+Day-0 bots vs ALI, DEGs (FDR<.05,|lFC|>1): 3159 up / 2785 down
+Day-10 bots vs ALI, DEGs: 5090 up / 4046 down
+  gene D0_vs_Prog ALI_vs_Prog D0_vs_ALI D0_vs_ALI_FDR D10_vs_ALI D10_vs_ALI_FDR
+ FOXC1       2.76        1.76      1.00       2.2e-06       0.15        2.4e-01
+  BMP7       6.04        4.53      1.51       2.5e-03      -1.32        4.1e-02
+ FOXA2      -6.78       -8.07      1.28       5.0e-01       3.22        6.1e-02
+ FOXP2       2.62        1.05      1.57       1.4e-05       2.19        5.3e-07
+ FOXA1       2.81        2.36      0.45       9.7e-04       0.40        3.6e-03
+ HESX1       1.65        0.29      1.36       4.0e-02       1.73        1.3e-02
+   SHH       0.21        4.48     -4.26       1.8e-05      -0.61        1.5e-01
+    gene D0_vs_Prog ALI_vs_Prog D0_vs_ALI
+   DNAH5        4.2         4.1       0.1
+    TP63       -1.4        -2.7       1.2
+   FOXJ1        7.6         3.6       4.0
+ SCGB1A1        9.7        13.6      -3.9
+   TPPP3        8.5         3.4       5.1
+  DNALI1        4.8         2.8       2.1
+    KRT5       -1.4        -3.8       2.4
+  MUC5AC        8.9        12.2      -3.4
+
+Top 10 genes by p, Day-0 vs progenitor:
+       gene         ensembl logFC
+   SERPINB1 ENSG00000021355  3.55
+       LIPG ENSG00000101670 -4.18
+     SPINK5 ENSG00000133710  4.92
+       LCN2 ENSG00000148346  7.12
+ ST6GALNAC1 ENSG00000070526  3.23
+       SLPI ENSG00000124107  7.37
+       FEZ1 ENSG00000149557 -4.72
+       <NA> ENSG00000291738  9.50
+       MUC1 ENSG00000185499  7.68
+      ERBB3 ENSG00000065361  3.62

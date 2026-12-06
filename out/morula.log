@@ -1,0 +1,88 @@
+Yan cells: morula 16  8-cell 20  genes 18966 
+                  morula RPKM>2  activated: morula>2 & 8cell<=2 
+                           9272                            1216 
+activated: morula>2 & >2x 8cell 
+                           1981 
+Tested anthrobot genes also measured in Yan: 12515 of 22518 
+    contrast       up_rule                      morula_set up_genes in_set
+  D0_vs_Prog FDR<.05 lFC>1                   morula RPKM>2     2668    828
+  D0_vs_Prog FDR<.05 lFC>1  activated: morula>2 & 8cell<=2     2668    190
+  D0_vs_Prog FDR<.05 lFC>1 activated: morula>2 & >2x 8cell     2668    221
+  D0_vs_Prog FDR<.05 lFC>2                   morula RPKM>2     1503    322
+  D0_vs_Prog FDR<.05 lFC>2  activated: morula>2 & 8cell<=2     1503     99
+  D0_vs_Prog FDR<.05 lFC>2 activated: morula>2 & >2x 8cell     1503    113
+  D0_vs_Prog  p<.005 lFC>4                   morula RPKM>2      611    118
+  D0_vs_Prog  p<.005 lFC>4  activated: morula>2 & 8cell<=2      611     39
+  D0_vs_Prog  p<.005 lFC>4 activated: morula>2 & >2x 8cell      611     40
+ D10_vs_Prog FDR<.05 lFC>1                   morula RPKM>2     3019    974
+ D10_vs_Prog FDR<.05 lFC>1  activated: morula>2 & 8cell<=2     3019    215
+ D10_vs_Prog FDR<.05 lFC>1 activated: morula>2 & >2x 8cell     3019    256
+ D10_vs_Prog FDR<.05 lFC>2                   morula RPKM>2     1951    476
+ D10_vs_Prog FDR<.05 lFC>2  activated: morula>2 & 8cell<=2     1951    125
+ D10_vs_Prog FDR<.05 lFC>2 activated: morula>2 & >2x 8cell     1951    136
+ D10_vs_Prog  p<.005 lFC>4                   morula RPKM>2      898    178
+ D10_vs_Prog  p<.005 lFC>4  activated: morula>2 & 8cell<=2      898     58
+ D10_vs_Prog  p<.005 lFC>4 activated: morula>2 & >2x 8cell      898     57
+ ALI_vs_Prog FDR<.05 lFC>1                   morula RPKM>2     2483    734
+ ALI_vs_Prog FDR<.05 lFC>1  activated: morula>2 & 8cell<=2     2483    167
+ ALI_vs_Prog FDR<.05 lFC>1 activated: morula>2 & >2x 8cell     2483    203
+ ALI_vs_Prog FDR<.05 lFC>2                   morula RPKM>2     1423    315
+ ALI_vs_Prog FDR<.05 lFC>2  activated: morula>2 & 8cell<=2     1423     85
+ ALI_vs_Prog FDR<.05 lFC>2 activated: morula>2 & >2x 8cell     1423     98
+ ALI_vs_Prog  p<.005 lFC>4                   morula RPKM>2      520    101
+ ALI_vs_Prog  p<.005 lFC>4  activated: morula>2 & 8cell<=2      520     33
+ ALI_vs_Prog  p<.005 lFC>4 activated: morula>2 & >2x 8cell      520     39
+   D0_vs_ALI FDR<.05 lFC>1                   morula RPKM>2     1609    561
+   D0_vs_ALI FDR<.05 lFC>1  activated: morula>2 & 8cell<=2     1609    112
+   D0_vs_ALI FDR<.05 lFC>1 activated: morula>2 & >2x 8cell     1609    157
+   D0_vs_ALI FDR<.05 lFC>2                   morula RPKM>2      654    149
+   D0_vs_ALI FDR<.05 lFC>2  activated: morula>2 & 8cell<=2      654     41
+   D0_vs_ALI FDR<.05 lFC>2 activated: morula>2 & >2x 8cell      654     56
+   D0_vs_ALI  p<.005 lFC>4                   morula RPKM>2      144     29
+   D0_vs_ALI  p<.005 lFC>4  activated: morula>2 & 8cell<=2      144      8
+   D0_vs_ALI  p<.005 lFC>4 activated: morula>2 & >2x 8cell      144      8
+ pct_up pct_all_tested odds_ratio        p
+   31.0           57.8       0.24 4.0e-218
+    7.1            6.4       1.15  9.9e-02
+    8.3           11.3       0.66  1.7e-08
+   21.4           57.8       0.16 1.6e-206
+    6.6            6.4       1.03  7.8e-01
+    7.5           11.3       0.61  3.4e-07
+   19.3           57.8       0.16  1.3e-88
+    6.4            6.4       0.99  1.0e+00
+    6.5           11.3       0.54  7.7e-05
+   32.3           57.8       0.25 6.9e-233
+    7.1            6.4       1.16  7.3e-02
+    8.5           11.3       0.67  1.2e-08
+   24.4           57.8       0.18 8.3e-234
+    6.4            6.4       1.00  1.0e+00
+    7.0           11.3       0.55  7.4e-12
+   19.8           57.8       0.16 5.4e-129
+    6.5            6.4       1.01  9.4e-01
+    6.3           11.3       0.51  3.1e-07
+   29.6           57.8       0.23 4.0e-222
+    6.7            6.4       1.07  4.9e-01
+    8.2           11.3       0.65  2.4e-08
+   22.1           57.8       0.17 1.6e-186
+    6.0            6.4       0.92  4.9e-01
+    6.9           11.3       0.55  6.1e-09
+   19.4           57.8       0.16  1.1e-74
+    6.3            6.4       0.99  1.0e+00
+    7.5           11.3       0.63  4.5e-03
+   34.9           57.8       0.34  1.2e-87
+    7.0            6.4       1.11  3.5e-01
+    9.8           11.3       0.83  4.3e-02
+   22.8           57.8       0.20  3.8e-78
+    6.3            6.4       0.97  9.3e-01
+    8.6           11.3       0.73  2.6e-02
+   20.1           57.8       0.18  2.8e-20
+    5.6            6.4       0.86  8.6e-01
+    5.6           11.3       0.46  3.3e-02
+
+Using all up-DEGs as denominator (genes missing from Yan counted as not-morula):
+  D0_vs_Prog   morula RPKM>2                       15.2%  (all tested genes: 32.1%)
+  D0_vs_Prog   activated: morula>2 & 8cell<=2       3.5%  (all tested genes:  3.6%)
+  D0_vs_Prog   activated: morula>2 & >2x 8cell      4.1%  (all tested genes:  6.3%)
+  ALI_vs_Prog  morula RPKM>2                       15.4%  (all tested genes: 32.1%)
+  ALI_vs_Prog  activated: morula>2 & 8cell<=2       3.5%  (all tested genes:  3.6%)
+  ALI_vs_Prog  activated: morula>2 & >2x 8cell      4.2%  (all tested genes:  6.3%)

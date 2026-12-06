@@ -1,0 +1,37 @@
+"contrast","up_rule","morula_set","up_genes","in_set","pct_up","pct_all_tested","odds_ratio","p"
+"D0_vs_Prog","FDR<.05 lFC>1","morula RPKM>2",2668,828,31,57.8,0.24,4e-218
+"D0_vs_Prog","FDR<.05 lFC>1","activated: morula>2 & 8cell<=2",2668,190,7.1,6.4,1.15,0.099
+"D0_vs_Prog","FDR<.05 lFC>1","activated: morula>2 & >2x 8cell",2668,221,8.3,11.3,0.66,1.7e-08
+"D0_vs_Prog","FDR<.05 lFC>2","morula RPKM>2",1503,322,21.4,57.8,0.16,1.6e-206
+"D0_vs_Prog","FDR<.05 lFC>2","activated: morula>2 & 8cell<=2",1503,99,6.6,6.4,1.03,0.78
+"D0_vs_Prog","FDR<.05 lFC>2","activated: morula>2 & >2x 8cell",1503,113,7.5,11.3,0.61,3.4e-07
+"D0_vs_Prog","p<.005 lFC>4","morula RPKM>2",611,118,19.3,57.8,0.16,1.3e-88
+"D0_vs_Prog","p<.005 lFC>4","activated: morula>2 & 8cell<=2",611,39,6.4,6.4,0.99,1
+"D0_vs_Prog","p<.005 lFC>4","activated: morula>2 & >2x 8cell",611,40,6.5,11.3,0.54,7.7e-05
+"D10_vs_Prog","FDR<.05 lFC>1","morula RPKM>2",3019,974,32.3,57.8,0.25,6.9e-233
+"D10_vs_Prog","FDR<.05 lFC>1","activated: morula>2 & 8cell<=2",3019,215,7.1,6.4,1.16,0.073
+"D10_vs_Prog","FDR<.05 lFC>1","activated: morula>2 & >2x 8cell",3019,256,8.5,11.3,0.67,1.2e-08
+"D10_vs_Prog","FDR<.05 lFC>2","morula RPKM>2",1951,476,24.4,57.8,0.18,8.3e-234
+"D10_vs_Prog","FDR<.05 lFC>2","activated: morula>2 & 8cell<=2",1951,125,6.4,6.4,1,1
+"D10_vs_Prog","FDR<.05 lFC>2","activated: morula>2 & >2x 8cell",1951,136,7,11.3,0.55,7.4e-12
+"D10_vs_Prog","p<.005 lFC>4","morula RPKM>2",898,178,19.8,57.8,0.16,5.4e-129
+"D10_vs_Prog","p<.005 lFC>4","activated: morula>2 & 8cell<=2",898,58,6.5,6.4,1.01,0.94
+"D10_vs_Prog","p<.005 lFC>4","activated: morula>2 & >2x 8cell",898,57,6.3,11.3,0.51,3.1e-07
+"ALI_vs_Prog","FDR<.05 lFC>1","morula RPKM>2",2483,734,29.6,57.8,0.23,4e-222
+"ALI_vs_Prog","FDR<.05 lFC>1","activated: morula>2 & 8cell<=2",2483,167,6.7,6.4,1.07,0.49
+"ALI_vs_Prog","FDR<.05 lFC>1","activated: morula>2 & >2x 8cell",2483,203,8.2,11.3,0.65,2.4e-08
+"ALI_vs_Prog","FDR<.05 lFC>2","morula RPKM>2",1423,315,22.1,57.8,0.17,1.6e-186
+"ALI_vs_Prog","FDR<.05 lFC>2","activated: morula>2 & 8cell<=2",1423,85,6,6.4,0.92,0.49
+"ALI_vs_Prog","FDR<.05 lFC>2","activated: morula>2 & >2x 8cell",1423,98,6.9,11.3,0.55,6.1e-09
+"ALI_vs_Prog","p<.005 lFC>4","morula RPKM>2",520,101,19.4,57.8,0.16,1.1e-74
+"ALI_vs_Prog","p<.005 lFC>4","activated: morula>2 & 8cell<=2",520,33,6.3,6.4,0.99,1
+"ALI_vs_Prog","p<.005 lFC>4","activated: morula>2 & >2x 8cell",520,39,7.5,11.3,0.63,0.0045
+"D0_vs_ALI","FDR<.05 lFC>1","morula RPKM>2",1609,561,34.9,57.8,0.34,1.2e-87
+"D0_vs_ALI","FDR<.05 lFC>1","activated: morula>2 & 8cell<=2",1609,112,7,6.4,1.11,0.35
+"D0_vs_ALI","FDR<.05 lFC>1","activated: morula>2 & >2x 8cell",1609,157,9.8,11.3,0.83,0.043
+"D0_vs_ALI","FDR<.05 lFC>2","morula RPKM>2",654,149,22.8,57.8,0.2,3.8e-78
+"D0_vs_ALI","FDR<.05 lFC>2","activated: morula>2 & 8cell<=2",654,41,6.3,6.4,0.97,0.93
+"D0_vs_ALI","FDR<.05 lFC>2","activated: morula>2 & >2x 8cell",654,56,8.6,11.3,0.73,0.026
+"D0_vs_ALI","p<.005 lFC>4","morula RPKM>2",144,29,20.1,57.8,0.18,2.8e-20
+"D0_vs_ALI","p<.005 lFC>4","activated: morula>2 & 8cell<=2",144,8,5.6,6.4,0.86,0.86
+"D0_vs_ALI","p<.005 lFC>4","activated: morula>2 & >2x 8cell",144,8,5.6,11.3,0.46,0.033

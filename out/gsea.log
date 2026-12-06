@@ -1,0 +1,201 @@
+GO BP sets tested: 5392 
+
+
+
+== D0_vs_Prog: 1291 sets BH<0.05 (340 up, 951 down) of 5392
+                                                                   term
+                                                                 <char>
+ 1:                                                    axoneme assembly
+ 2:                                        microtubule bundle formation
+ 3:                                                     cilium movement
+ 4:                                    axonemal dynein complex assembly
+ 5:                         cilium or flagellum-dependent cell motility
+ 6:                                      cilium-dependent cell motility
+ 7:                           cilium movement involved in cell motility
+ 8:                                              motile cilium assembly
+ 9:                                          flagellated sperm motility
+10:                                                      sperm motility
+11:                                            sperm flagellum assembly
+12: epithelial cilium movement involved in extracellular fluid movement
+13:                                           outer dynein arm assembly
+14:                                           inner dynein arm assembly
+15:                                              sperm axoneme assembly
+         NES         padj  size
+       <num>        <num> <int>
+ 1: 3.694425 1.325613e-26    90
+ 2: 3.272255 4.065936e-20   118
+ 3: 3.127345 9.343374e-25   216
+ 4: 3.079110 7.646891e-12    36
+ 5: 2.942938 3.765001e-18   191
+ 6: 2.942938 3.765001e-18   191
+ 7: 2.932450 1.512353e-19   189
+ 8: 2.915451 3.648943e-11    69
+ 9: 2.831095 4.003093e-16   175
+10: 2.831095 4.003093e-16   175
+11: 2.702862 1.965936e-07    47
+12: 2.700156 8.103065e-07    21
+13: 2.670542 3.680323e-07    18
+14: 2.635240 6.244507e-07    17
+15: 2.631660 1.132388e-06    29
+
+
+
+== ALI_vs_Prog: 1878 sets BH<0.05 (992 up, 886 down) of 5392
+                                                   term      NES         padj
+                                                 <char>    <num>        <num>
+ 1:                              granulocyte chemotaxis 2.460111 2.899339e-08
+ 2:                      antimicrobial humoral response 2.448798 5.743562e-08
+ 3:                             humoral immune response 2.374107 3.369739e-09
+ 4:                                leukocyte chemotaxis 2.373619 1.073320e-09
+ 5:  negative regulation of leukocyte mediated immunity 2.349706 1.417932e-05
+ 6:          transforming growth factor beta production 2.326386 9.717203e-05
+ 7:                          collagen catabolic process 2.323538 4.342163e-05
+ 8:     positive regulation of interleukin-8 production 2.307289 1.157106e-05
+ 9:                         neuron cellular homeostasis 2.305926 4.555623e-06
+10: multicellular organismal-level chemical homeostasis 2.291586 1.622478e-05
+11:           regulation of leukocyte mediated immunity 2.286258 5.833172e-09
+12:                                        cell killing 2.278618 4.499367e-08
+13:         positive regulation of macrophage migration 2.276345 2.752729e-04
+14:                          regulation of cell killing 2.272067 4.487665e-06
+15:                      antibacterial humoral response 2.270470 2.509158e-05
+     size
+    <int>
+ 1:    84
+ 2:    89
+ 3:   147
+ 4:   153
+ 5:    40
+ 6:    33
+ 7:    31
+ 8:    48
+ 9:    44
+10:    54
+11:   161
+12:   122
+13:    22
+14:    60
+15:    42
+
+
+
+== D0_vs_ALI: 1173 sets BH<0.05 (187 up, 986 down) of 5392
+                                                                    term
+                                                                  <char>
+ 1:                                                     axoneme assembly
+ 2:                               negative regulation of myoblast fusion
+ 3:                                                      cilium movement
+ 4:                                         microtubule bundle formation
+ 5: negative regulation of syncytium formation by plasma membrane fusion
+ 6:                          cilium or flagellum-dependent cell motility
+ 7:                                       cilium-dependent cell motility
+ 8:                            cilium movement involved in cell motility
+ 9:                                     axonemal dynein complex assembly
+10:                                        regulation of myoblast fusion
+11:                                           flagellated sperm motility
+12:                                                       sperm motility
+13:                                               motile cilium assembly
+14:          regulation of syncytium formation by plasma membrane fusion
+15:                                               intraciliary transport
+         NES         padj  size
+       <num>        <num> <int>
+ 1: 3.711999 1.391109e-31    90
+ 2: 3.510895 6.402435e-24    46
+ 3: 3.459549 5.126573e-39   216
+ 4: 3.409970 1.374985e-26   118
+ 5: 3.388992 3.628794e-20    49
+ 6: 3.330248 1.750651e-32   191
+ 7: 3.330248 1.750651e-32   191
+ 8: 3.326095 1.391109e-31   189
+ 9: 3.312798 1.070980e-17    36
+10: 3.221051 9.290547e-17    54
+11: 3.200567 2.253269e-26   175
+12: 3.200567 2.253269e-26   175
+13: 3.162304 1.114354e-16    69
+14: 2.994807 2.261566e-12    60
+15: 2.983256 9.112120e-13    53
+
+
+
+== D10_vs_Prog: 2305 sets BH<0.05 (147 up, 2158 down) of 5392
+                                           term      NES         padj  size
+                                         <char>    <num>        <num> <int>
+ 1:                            axoneme assembly 4.765782 1.049764e-56    90
+ 2:                             cilium movement 4.595141 3.222368e-66   216
+ 3:   cilium movement involved in cell motility 4.385437 1.556973e-53   189
+ 4: cilium or flagellum-dependent cell motility 4.368954 2.621186e-53   191
+ 5:              cilium-dependent cell motility 4.368954 2.621186e-53   191
+ 6:                microtubule bundle formation 4.286573 4.473758e-40   118
+ 7:                  flagellated sperm motility 4.265228 5.596675e-47   175
+ 8:                              sperm motility 4.265228 5.596675e-47   175
+ 9:                         cilium organization 4.256672 8.923175e-75   412
+10:                             cilium assembly 4.202464 3.568862e-69   382
+11:                      intraciliary transport 4.112682 6.245688e-32    53
+12:                      motile cilium assembly 3.932415 1.428600e-26    69
+13:            axonemal dynein complex assembly 3.901566 1.078592e-23    36
+14:                  microtubule-based movement 3.747609 1.106569e-53   441
+15:                    sperm flagellum assembly 3.715512 1.369622e-19    47
+
+Focus terms (NES > 0 = up in first group):
+                                     term D0_vs_Prog_NES D0_vs_Prog_padj
+       multicellular organism development             NA              NA
+                       embryo development          -1.26         1.0e-01
+                  embryonic morphogenesis           1.44         3.6e-02
+            pattern specification process           1.54         1.1e-02
+                          regionalization           1.56         8.5e-03
+ anterior/posterior pattern specification          -1.25         2.9e-01
+         dorsal/ventral pattern formation           1.12         4.3e-01
+     determination of left/right symmetry           2.10         7.1e-04
+              embryonic organ development           1.32         9.8e-02
+                             gastrulation          -0.97         6.2e-01
+                     cell fate commitment           1.01         5.5e-01
+                          cilium assembly           2.38         4.2e-15
+                          cilium movement           3.13         9.3e-25
+                         axoneme assembly           3.69         1.3e-26
+ D0_vs_Prog_rank ALI_vs_Prog_NES ALI_vs_Prog_padj ALI_vs_Prog_rank
+            <NA>              NA               NA             <NA>
+       3734/5392           -1.22          5.8e-02        4105/5392
+        587/5392            1.09          3.3e-01        2413/5392
+        381/5392            1.05          4.4e-01        2556/5392
+        359/5392            1.07          4.0e-01        2489/5392
+       3710/5392           -0.94          6.4e-01        3539/5392
+       1532/5392            1.23          3.0e-01        1941/5392
+         47/5392            1.39          1.3e-01        1393/5392
+        869/5392            1.01          5.2e-01        2666/5392
+       2854/5392           -0.93          6.5e-01        3535/5392
+       1856/5392           -0.87          8.0e-01        3447/5392
+         20/5392            0.98          5.9e-01        2774/5392
+          3/5392            1.46          8.8e-03        1168/5392
+          1/5392            2.16          7.4e-06          35/5392
+ D0_vs_ALI_NES D0_vs_ALI_padj D0_vs_ALI_rank D10_vs_Prog_NES D10_vs_Prog_padj
+            NA             NA           <NA>              NA               NA
+          1.30        2.1e-02       467/5392           -1.99          1.1e-08
+          1.46        6.8e-03       268/5392           -1.78          2.2e-04
+          1.69        5.8e-04       139/5392            1.70          8.2e-04
+          1.63        3.8e-03       156/5392            1.71          1.9e-03
+         -0.84        8.4e-01      1992/5392           -1.41          1.0e-01
+         -0.92        7.0e-01      2171/5392            1.12          4.0e-01
+          2.13        1.0e-04        51/5392            2.61          1.0e-07
+          1.24        1.6e-01       574/5392           -1.34          7.8e-02
+         -1.16        3.6e-01      2937/5392           -2.48          2.7e-07
+          1.05        5.2e-01       989/5392           -1.72          3.8e-03
+          2.86        7.7e-31        19/5392            4.20          3.6e-69
+          3.46        5.1e-39         3/5392            4.60          3.2e-66
+          3.71        1.4e-31         1/5392            4.77          1.0e-56
+ D10_vs_Prog_rank
+             <NA>
+        4449/5392
+        3938/5392
+         108/5392
+         106/5392
+        2778/5392
+         476/5392
+          38/5392
+        2535/5392
+        5084/5392
+        3803/5392
+          10/5392
+           2/5392
+           1/5392
+
+Correlation of GO NES, D0_vs_Prog vs ALI_vs_Prog: r = 0.736 
+GO terms up in D0 bots: 340  also up in ALI: 231 (68%)

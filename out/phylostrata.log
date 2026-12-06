@@ -1,0 +1,56 @@
+Protein-coding genes with an age: 18584 
+
+Expressed genes (group-mean CPM > 1) per stratum:
+                             Progenitor_Cells ALI_Culture Day_0_Bots
+Prokaryote-shared (all life)             1904        1993       2004
+Eukaryota                                4369        4505       4555
+Opisthokonta                              801         843        844
+Eumetazoa                                2839        3083       3094
+Vertebrata                               1244        1399       1373
+Mammalia                                  637         735        714
+                             Day_10_Bots Day_10_Bridge_Bots
+Prokaryote-shared (all life)        2024               2021
+Eukaryota                           4587               4590
+Opisthokonta                         850                859
+Eumetazoa                           3062               3084
+Vertebrata                          1362               1373
+Mammalia                             731                739
+
+Share of expressed genes that are prokaryote-shared:
+  Progenitor_Cells        ALI_Culture         Day_0_Bots        Day_10_Bots 
+             16.14              15.87              15.92              16.04 
+Day_10_Bridge_Bots 
+             15.96 
+
+DEGs (FDR<.05, |logFC|>2): share that are prokaryote-shared vs all tested genes
+    contrast  dir DEGs_with_age prok_shared pct_prok pct_background odds_ratio
+  D0_vs_Prog   up          1893         230     12.2           15.2       0.75
+  D0_vs_Prog down           937         158     16.9           15.2       1.14
+ D10_vs_Prog   up          2461         308     12.5           15.2       0.77
+ D10_vs_Prog down          1830         302     16.5           15.2       1.12
+ ALI_vs_Prog   up          1772         229     12.9           15.2       0.81
+ ALI_vs_Prog down           737         119     16.1           15.2       1.08
+   D0_vs_ALI   up           885          97     11.0           15.2       0.67
+   D0_vs_ALI down           879         115     13.1           15.2       0.83
+  D10_vs_ALI   up          1473         186     12.6           15.2       0.79
+  D10_vs_ALI down          1378         155     11.2           15.2       0.69
+       p pct_mammal pct_mammal_bg
+ 5.8e-05       10.5             7
+ 1.4e-01        7.3             7
+ 4.1e-05       10.6             7
+ 9.4e-02        7.1             7
+ 4.2e-03       11.6             7
+ 4.6e-01        9.0             7
+ 1.9e-04       10.2             7
+ 7.3e-02       12.4             7
+ 3.6e-03       10.1             7
+ 1.1e-05       10.7             7
+
+Stratum profile (%) of up-regulated genes:
+                             background D0_vs_Prog ALI_vs_Prog D0_vs_ALI
+Prokaryote-shared (all life)       15.2       12.2        12.9      11.0
+Eukaryota                          33.8       23.0        20.1      24.2
+Opisthokonta                        6.5        6.2         5.2       7.6
+Eumetazoa                          25.5       29.6        29.8      30.8
+Vertebrata                         11.9       18.5        20.3      16.3
+Mammalia                            7.0       10.5        11.6      10.2

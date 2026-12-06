@@ -1,0 +1,7 @@
+Rlib/
+.DS_Store
+EMAIL_*
+data/GSE281379_tx2gene_counts.rds
+data/GSE281379_tx2gene_tpm.rds
+data/GSE281379_gizem_rnaseq.html
+data/GSE281379_series_matrix.txt
