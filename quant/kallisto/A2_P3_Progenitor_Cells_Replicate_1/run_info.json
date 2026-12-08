@@ -1,0 +1,14 @@
+{
+	"n_targets": 275741,
+	"n_bootstraps": 0,
+	"n_processed": 18553961,
+	"n_pseudoaligned": 17072038,
+	"n_unique": 3006617,
+	"p_pseudoaligned": 92.0,
+	"p_unique": 16.2,
+	"kallisto_version": "0.52.0",
+	"index_version": 13,
+	"k-mer length": 31,
+	"start_time": "Tue Dec  8 14:10:52 2026",
+	"call": "kallisto quant -i /Users/pankaj/Downloads/anthrobot-replication/ref/Homo_sapiens.GRCh38.cdna.ncrna.idx -o /Users/pankaj/Downloads/anthrobot-replication/quant/kallisto/A2_P3_Progenitor_Cells_Replicate_1 -b 0 -t 4 --single -l 180 -s 20 --rf-stranded /Users/pankaj/Downloads/anthrobot-replication/quant/tmp/SRR31281598/trimmed.fastq.gz"
+}

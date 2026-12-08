@@ -1,0 +1,12 @@
+
+[quant] fragment length distribution is truncated gaussian with mean = 180, sd = 20
+[index] k-mer length: 31
+[index] number of targets: 275,741
+[index] number of k-mers: 149,467,243
+[quant] running in single-end mode
+[quant] will process file 1: /Users/pankaj/Downloads/anthrobot-replication/quant/tmp/SRR31281581/trimmed.fastq.gz
+[quant] finding pseudoalignments for the reads ...[progress] 1M reads processed (89.8% mapped)             [progress] 2M reads processed (89.8% mapped)             [progress] 3M reads processed (89.8% mapped)             [progress] 4M reads processed (89.8% mapped)             [progress] 5M reads processed (89.8% mapped)             [progress] 6M reads processed (89.8% mapped)             [progress] 7M reads processed (89.8% mapped)             [progress] 8M reads processed (89.8% mapped)             [progress] 9M reads processed (89.8% mapped)             [progress] 10M reads processed (89.8% mapped)             [progress] 11M reads processed (89.8% mapped)             [progress] 12M reads processed (89.8% mapped)             [progress] 13M reads processed (89.8% mapped)             [progress] 15M reads processed (89.8% mapped)             [progress] 16M reads processed (89.8% mapped)             [progress] 17M reads processed (89.8% mapped)              done
+[quant] processed 17,797,915 reads, 15,975,191 reads pseudoaligned
+[   em] quantifying the abundances ... done
+[   em] the Expectation-Maximization algorithm ran for 1,550 rounds
+

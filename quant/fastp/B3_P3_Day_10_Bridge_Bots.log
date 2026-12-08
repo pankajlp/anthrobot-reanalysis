@@ -1,0 +1,32 @@
+Read1 before filtering:
+total reads: 15650622
+total bases: 1580712822
+Q20 bases: 1561769094(98.8016%)
+Q30 bases: 1527534430(96.6358%)
+Q40 bases: 0(0%)
+
+Read1 after filtering:
+total reads: 15594304
+total bases: 1569565875
+Q20 bases: 1552631780(98.9211%)
+Q30 bases: 1519384876(96.8029%)
+Q40 bases: 0(0%)
+
+Filtering result:
+reads passed filter: 15594304
+reads failed due to low quality: 33752
+reads failed due to too many N: 968
+reads failed due to too short: 6058
+reads failed due to adapter dimer: 15540
+reads with adapter trimmed: 355209
+bases trimmed due to adapters: 6076638
+reads with polyX in 3' end: 76238
+bases trimmed in polyX tail: 2012231
+
+Duplication rate (may be overestimated since this is SE data): 47.2119%
+
+JSON report: /Users/pankaj/Downloads/anthrobot-replication/quant/fastp/B3_P3_Day_10_Bridge_Bots.json
+HTML report: /Users/pankaj/Downloads/anthrobot-replication/quant/fastp/B3_P3_Day_10_Bridge_Bots.html
+
+fastp --stdin -o /Users/pankaj/Downloads/anthrobot-replication/quant/tmp/SRR31281582/trimmed.fastq.gz --trim_poly_x --adapter_sequence GATCGGAAGAGCACACGTCTGAACTCCAGTCAC -h /Users/pankaj/Downloads/anthrobot-replication/quant/fastp/B3_P3_Day_10_Bridge_Bots.html -j /Users/pankaj/Downloads/anthrobot-replication/quant/fastp/B3_P3_Day_10_Bridge_Bots.json -w 4 
+fastp v1.4.0, time used: 27 seconds

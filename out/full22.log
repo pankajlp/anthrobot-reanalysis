@@ -1,0 +1,279 @@
+== Samples
+                             Sample              Group Passage in_GEO_counts
+ A1_P2_Progenitor_Cells_Replicate_1   Progenitor_Cells      P2          TRUE
+ C1_P2_Progenitor_Cells_Replicate_2   Progenitor_Cells      P2         FALSE
+ A2_P3_Progenitor_Cells_Replicate_1   Progenitor_Cells      P3         FALSE
+ C2_P3_Progenitor_Cells_Replicate_2   Progenitor_Cells      P3          TRUE
+ C3_P3_Progenitor_Cells_Replicate_3   Progenitor_Cells      P3          TRUE
+ A3_P4_Progenitor_Cells_Replicate_1   Progenitor_Cells      P4         FALSE
+ C4_P4_Progenitor_Cells_Replicate_2   Progenitor_Cells      P4         FALSE
+      B7_P2_ALI_Culture_Replicate_1        ALI_Culture      P2          TRUE
+      D1_P2_ALI_Culture_Replicate_2        ALI_Culture      P2          TRUE
+      D2_P2_ALI_Culture_Replicate_3        ALI_Culture      P2          TRUE
+       A4_P2_Day_0_Bots_Replicate_1         Day_0_Bots      P2          TRUE
+       C5_P2_Day_0_Bots_Replicate_2         Day_0_Bots      P2          TRUE
+       C6_P2_Day_0_Bots_Replicate_3         Day_0_Bots      P2          TRUE
+       A5_P4_Day_0_Bots_Replicate_1         Day_0_Bots      P4         FALSE
+       C7_P4_Day_0_Bots_Replicate_2         Day_0_Bots      P4         FALSE
+       C8_P4_Day_0_Bots_Replicate_3         Day_0_Bots      P4         FALSE
+      A1_P2_Day_10_Bots_Replicate_2        Day_10_Bots      P2         FALSE
+      A6_P2_Day_10_Bots_Replicate_1        Day_10_Bots      P2          TRUE
+      A2_P4_Day_10_Bots_Replicate_2        Day_10_Bots      P4         FALSE
+      A7_P4_Day_10_Bots_Replicate_1        Day_10_Bots      P4          TRUE
+           B2_P1_Day_10_Bridge_Bots Day_10_Bridge_Bots      P1          TRUE
+           B3_P3_Day_10_Bridge_Bots Day_10_Bridge_Bots      P3          TRUE
+ Mreads
+   16.1
+   12.1
+   17.1
+   12.7
+   12.9
+   13.9
+   12.5
+   16.0
+   15.9
+   11.5
+   14.7
+   13.6
+   52.2
+   12.6
+   16.8
+   17.2
+   97.7
+   15.1
+   96.1
+   18.4
+   16.3
+   13.0
+
+Group x passage:
+                    
+                     P1 P2 P3 P4
+  Progenitor_Cells    0  2  3  2
+  ALI_Culture         0  3  0  0
+  Day_0_Bots          0  3  0  3
+  Day_10_Bots         0  2  0  2
+  Day_10_Bridge_Bots  1  0  1  0
+
+
+######## A. Our re-quantification vs the lab's counts (13 shared samples)
+                             sample lab_Mcounts ours_Mcounts ratio
+ A1_P2_Progenitor_Cells_Replicate_1        32.2         16.1 0.502
+       A4_P2_Day_0_Bots_Replicate_1        29.2         14.7 0.502
+                  A6_P2_Day_10_Bots        30.1         15.1 0.502
+                  A7_P4_Day_10_Bots        36.6         18.4 0.502
+           B2_P1_Day_10_Bridge_Bots        32.4         16.3 0.502
+           B3_P3_Day_10_Bridge_Bots        25.9         13.0 0.501
+      B7_P2_ALI_Culture_Replicate_1        31.9         16.0 0.501
+ C2_P3_Progenitor_Cells_Replicate_2        25.4         12.7 0.502
+ C3_P3_Progenitor_Cells_Replicate_3        25.6         12.9 0.502
+       C5_P2_Day_0_Bots_Replicate_2        27.1         13.6 0.503
+       C6_P2_Day_0_Bots_Replicate_3       103.7         52.2 0.503
+      D1_P2_ALI_Culture_Replicate_2        31.6         15.9 0.502
+      D2_P2_ALI_Culture_Replicate_3        22.8         11.5 0.502
+ r_logCPM_expressed
+             0.9944
+             0.9937
+             0.9944
+             0.9946
+             0.9949
+             0.9942
+             0.9945
+             0.9937
+             0.9936
+             0.9942
+             0.9980
+             0.9945
+             0.9919
+calcNormFactors has been renamed to normLibSizes
+
+== A: lab pipeline on OUR counts, same 13 samples: n=13 cpmCutoff=0.57 minSamples=3 genes=20169
+  analysis    contrast DEGs   up down
+ A_ours_13  D0_vs_Prog 7953 4838 3115
+ A_ours_13   D10_vs_D0 7848 4452 3396
+ A_ours_13 ALI_vs_Prog 7107 4208 2899
+ A_ours_13   D0_vs_ALI 5139 2765 2374
+Named genes ( A_ours_13 ):
+  gene logFC.D0_vs_Prog FDR.D0_vs_Prog logFC.D10_vs_D0 FDR.D10_vs_D0
+ FOXA1             2.86        6.4e-10           -0.03       7.9e-01
+ FOXA2            -6.91        3.5e-06            1.90       1.2e-01
+ FOXC1             2.73        5.7e-09           -0.82       1.9e-05
+  BMP7             5.23        1.5e-06           -2.66       1.9e-04
+ HESX1             1.56        1.3e-02            0.08       8.7e-01
+ FOXP2             2.41        3.8e-06            0.73       6.7e-04
+   SHH             0.73        4.0e-01            3.48       1.0e-04
+ logFC.D0_vs_ALI FDR.D0_vs_ALI
+            0.45       7.2e-04
+            0.55       7.3e-01
+            0.99       3.7e-06
+            1.62       2.1e-03
+            2.06       4.5e-03
+            1.42       9.9e-05
+           -3.98       3.2e-05
+calcNormFactors has been renamed to normLibSizes
+
+== A: lab pipeline on LAB counts, 13 samples (reference): n=13 cpmCutoff=0.29 minSamples=3 genes=22518
+ analysis    contrast DEGs   up down
+ A_lab_13  D0_vs_Prog 8971 5443 3528
+ A_lab_13   D10_vs_D0 9089 5276 3813
+ A_lab_13 ALI_vs_Prog 8051 4780 3271
+ A_lab_13   D0_vs_ALI 5944 3159 2785
+D0_vs_Prog logFC correlation, ours vs lab counts: r = 0.983 over 20158 genes
+
+
+######## B. All 22 samples, lab pipeline (group only)
+calcNormFactors has been renamed to normLibSizes
+
+== B: all 22, ~0+Group: n=22 cpmCutoff=0.42 minSamples=4 genes=21250
+ analysis    contrast  DEGs   up down
+  B_all22  D0_vs_Prog  8143 5165 2978
+  B_all22 D10_vs_Prog 11747 7144 4603
+  B_all22   D10_vs_D0  8428 5028 3400
+  B_all22 ALI_vs_Prog  7106 4348 2758
+  B_all22   D0_vs_ALI  4265 2294 1971
+Named genes ( B_all22 ):
+  gene logFC.D0_vs_Prog FDR.D0_vs_Prog logFC.D10_vs_D0 FDR.D10_vs_D0
+ FOXA1             2.78        1.7e-14            0.14       2.5e-01
+ FOXA2            -6.40        2.3e-09            2.61       1.2e-03
+ FOXC1             2.81        1.4e-10           -0.36       4.9e-02
+  BMP7             4.54        1.6e-07           -2.31       9.3e-05
+ HESX1             1.10        3.7e-03            0.34       2.3e-01
+ FOXP2             2.48        3.2e-07            0.30       1.5e-01
+   SHH             1.07        1.6e-01            3.94       2.4e-07
+ logFC.D0_vs_ALI FDR.D0_vs_ALI
+            0.47       3.6e-03
+            0.90       5.7e-01
+            1.05       3.2e-04
+            0.91       2.2e-01
+            1.82       2.5e-03
+            1.22       7.9e-03
+           -3.64       2.6e-05
+
+
+######## C. Passage-adjusted and within-passage analyses
+calcNormFactors has been renamed to normLibSizes
+
+== C1: all 22, ~0+Group+Passage: n=22 cpmCutoff=0.42 minSamples=4 genes=21250
+            analysis    contrast  DEGs   up down
+ C1_passage_adjusted  D0_vs_Prog  7904 5126 2778
+ C1_passage_adjusted D10_vs_Prog 11211 6808 4403
+ C1_passage_adjusted   D10_vs_D0  8056 4737 3319
+ C1_passage_adjusted ALI_vs_Prog  6882 4281 2601
+ C1_passage_adjusted   D0_vs_ALI  4650 2593 2057
+Named genes ( C1_passage_adjusted ):
+  gene logFC.D0_vs_Prog FDR.D0_vs_Prog logFC.D10_vs_D0 FDR.D10_vs_D0
+ FOXA1             2.83        1.1e-12            0.16       2.9e-01
+ FOXA2            -6.59        3.2e-09            2.68       1.9e-04
+ FOXC1             2.81        8.4e-09           -0.32       2.5e-01
+  BMP7             4.48        1.5e-07           -2.26       4.4e-04
+ HESX1             1.00        6.7e-03            0.33       3.3e-01
+ FOXP2             2.37        1.3e-06            0.28       4.1e-01
+   SHH             1.07        1.5e-01            3.93       1.7e-05
+ logFC.D0_vs_ALI FDR.D0_vs_ALI
+            0.44       0.02500
+            1.17       0.19000
+            0.97       0.01100
+            1.51       0.03900
+            1.91       0.00034
+            1.32       0.00570
+           -3.77       0.00030
+calcNormFactors has been renamed to normLibSizes
+
+== C2: passage 2 only (Prog 2, D0 3, D10 2): n=7 cpmCutoff=0.32 minSamples=2 genes=21778
+   analysis    contrast  DEGs   up down
+ C2_P2_only  D0_vs_Prog  6872 3968 2904
+ C2_P2_only D10_vs_Prog 10338 5993 4345
+ C2_P2_only   D10_vs_D0  8616 5067 3549
+Named genes ( C2_P2_only ):
+  gene logFC.D0_vs_Prog FDR.D0_vs_Prog logFC.D10_vs_D0 FDR.D10_vs_D0
+ FOXA1             3.16        1.4e-04            0.27       0.19000
+ FOXA2            -7.50        7.5e-05            2.89       0.00980
+ FOXC1             2.73        1.3e-03           -0.30       0.26000
+  BMP7             5.27        5.3e-04           -2.38       0.00045
+ HESX1             1.24        5.9e-02            0.16       0.63000
+ FOXP2             2.13        2.4e-02            0.09       0.79000
+   SHH             0.22        9.0e-01            4.15       0.00190
+calcNormFactors has been renamed to normLibSizes
+
+== C3: passage 4 only (Prog 2, D0 3, D10 2): n=7 cpmCutoff=0.37 minSamples=2 genes=21090
+   analysis    contrast  DEGs   up down
+ C3_P4_only  D0_vs_Prog  6339 3841 2498
+ C3_P4_only D10_vs_Prog 10552 6435 4117
+ C3_P4_only   D10_vs_D0  7610 4715 2895
+Named genes ( C3_P4_only ):
+  gene logFC.D0_vs_Prog FDR.D0_vs_Prog logFC.D10_vs_D0 FDR.D10_vs_D0
+ FOXA1             2.51        4.2e-05            0.20        0.1400
+ FOXA2            -5.56        7.0e-04            2.44        0.0260
+ FOXC1             2.87        4.4e-03           -0.14        0.7100
+  BMP7             3.55        1.8e-02           -1.92        0.0330
+ HESX1             0.64        4.2e-01            0.71        0.1600
+ FOXP2             2.58        7.3e-03            0.69        0.0470
+   SHH             2.03        2.7e-01            3.74        0.0065
+
+D0_vs_Prog logFC, passage-2 vs passage-4 replicate experiments: r = 0.874 over 20601 genes
+DEGs in both passages: 4782; same direction: 4774 (P2-only DEGs 1875, P4-only DEGs 1445)
+calcNormFactors has been renamed to normLibSizes
+
+logCPM per sample (* = sample missing from GEO counts):
+      Progen_P2 Progen_P2* Progen_P3* Progen_P3 Progen_P3 Progen_P4* Progen_P4*
+FOXA1       3.6        3.5        4.1       4.0       4.0        4.2        4.3
+FOXA2       4.6        4.5        3.6       3.6       3.6        3.6        3.2
+FOXC1       2.9        2.9        2.9       2.8       3.1        2.9        2.9
+BMP7       -4.6       -4.6       -4.6      -4.6      -4.6       -4.6       -4.6
+HESX1      -1.7       -1.7       -1.4      -2.2      -2.2       -1.9       -1.4
+FOXP2       0.0        0.1       -1.0      -0.4      -0.3       -1.0       -0.8
+SHH        -4.6       -2.2       -4.6      -3.0      -4.6       -4.6       -4.6
+      ALI_Cu_P2 ALI_Cu_P2 ALI_Cu_P2 Day_0__P2 Day_0__P2 Day_0__P2 Day_0__P4*
+FOXA1       6.2       6.2       6.3       6.6       6.6       6.8        6.7
+FOXA2      -1.2      -4.6      -4.6      -1.4      -3.1      -3.1       -3.0
+FOXC1       4.5       4.6       4.9       5.7       5.6       5.6        5.8
+BMP7       -0.6      -1.7      -0.8       0.5       0.2       0.8       -2.3
+HESX1      -3.2      -2.5      -1.7      -0.2      -0.7      -0.4       -1.4
+FOXP2       0.7       0.8       0.8       2.4       2.2       2.1        1.5
+SHH         0.4       0.3       1.2      -3.2      -3.1      -3.1       -4.6
+      Day_0__P4* Day_0__P4* Day_10_P2* Day_10_P2 Day_10_P4* Day_10_P4 Day_10_P1
+FOXA1        6.6        6.8        7.3       6.6        7.1       6.8       6.6
+FOXA2       -2.6       -0.9        0.4      -1.3        0.7      -0.6       0.2
+FOXC1        5.7        5.8        5.8       4.8        6.1       5.0       4.7
+BMP7        -0.2       -0.9       -1.6      -1.5       -2.7      -2.4      -2.0
+HESX1       -0.3       -1.3       -0.2      -0.1       -0.1      -0.5      -0.6
+FOXP2        1.8        1.6        2.2       3.1        2.3       2.8       3.1
+SHH         -2.1       -1.3        1.1      -0.2        1.4       0.4      -1.1
+      Day_10_P3
+FOXA1       6.6
+FOXA2      -0.3
+FOXC1       4.7
+BMP7       -1.8
+HESX1       0.5
+FOXP2       3.0
+SHH        -0.4
+
+
+######## D. Overlap with ALI differentiation (all 22, passage-adjusted)
+ analysis up_shared_with_ALI down_shared_with_ALI r_logFC D0_vs_ALI_DEGs
+  B_all22              0.597                0.598   0.763           4265
+            analysis up_shared_with_ALI down_shared_with_ALI r_logFC
+ C1_passage_adjusted              0.604                0.557   0.751
+ D0_vs_ALI_DEGs
+           4650
+
+
+######## E. Prokaryote-shared ('all life') genes among up-DEGs (FDR<.05, logFC>2)
+            analysis    contrast up_DEGs_with_age pct_all_life pct_background
+             B_all22  D0_vs_Prog             1831         12.5           15.3
+             B_all22 ALI_vs_Prog             1653         14.0           15.3
+             B_all22   D0_vs_ALI              710         11.1           15.3
+ C1_passage_adjusted  D0_vs_Prog             1886         12.8           15.3
+ C1_passage_adjusted ALI_vs_Prog             1664         13.8           15.3
+ C1_passage_adjusted   D0_vs_ALI              783         11.1           15.3
+          C2_P2_only  D0_vs_Prog             1693         12.3           15.3
+          C3_P4_only  D0_vs_Prog             1770         12.9           15.3
+ odds_ratio       p
+       0.77 0.00030
+       0.89 0.11000
+       0.68 0.00110
+       0.79 0.00086
+       0.87 0.06500
+       0.68 0.00061
+       0.76 0.00024
+       0.80 0.00270

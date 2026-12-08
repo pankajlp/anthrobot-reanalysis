@@ -1,0 +1,14 @@
+{
+	"n_targets": 275741,
+	"n_bootstraps": 0,
+	"n_processed": 59790975,
+	"n_pseudoaligned": 52172029,
+	"n_unique": 11447994,
+	"p_pseudoaligned": 87.3,
+	"p_unique": 19.1,
+	"kallisto_version": "0.52.0",
+	"index_version": 13,
+	"k-mer length": 31,
+	"start_time": "Tue Dec  8 13:52:47 2026",
+	"call": "kallisto quant -i /Users/pankaj/Downloads/anthrobot-replication/ref/Homo_sapiens.GRCh38.cdna.ncrna.idx -o /Users/pankaj/Downloads/anthrobot-replication/quant/kallisto/C6_P2_Day_0_Bots_Replicate_3 -b 0 -t 4 --single -l 180 -s 20 --rf-stranded /Users/pankaj/Downloads/anthrobot-replication/quant/tmp/SRR31281591/trimmed.fastq.gz"
+}

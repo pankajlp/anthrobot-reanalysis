@@ -1,0 +1,32 @@
+Read1 before filtering:
+total reads: 17782696
+total bases: 1796052296
+Q20 bases: 1774057926(98.7754%)
+Q30 bases: 1733960643(96.5429%)
+Q40 bases: 0(0%)
+
+Read1 after filtering:
+total reads: 17711991
+total bases: 1783747257
+Q20 bases: 1764111867(98.8992%)
+Q30 bases: 1725166417(96.7159%)
+Q40 bases: 0(0%)
+
+Filtering result:
+reads passed filter: 17711991
+reads failed due to low quality: 40765
+reads failed due to too many N: 1071
+reads failed due to too short: 6531
+reads failed due to adapter dimer: 22338
+reads with adapter trimmed: 348608
+bases trimmed due to adapters: 6400481
+reads with polyX in 3' end: 80724
+bases trimmed in polyX tail: 2145638
+
+Duplication rate (may be overestimated since this is SE data): 58.2664%
+
+JSON report: /Users/pankaj/Downloads/anthrobot-replication/quant/fastp/D1_P2_ALI_Culture_Replicate_2.json
+HTML report: /Users/pankaj/Downloads/anthrobot-replication/quant/fastp/D1_P2_ALI_Culture_Replicate_2.html
+
+fastp --stdin -o /Users/pankaj/Downloads/anthrobot-replication/quant/tmp/SRR31281580/trimmed.fastq.gz --trim_poly_x --adapter_sequence GATCGGAAGAGCACACGTCTGAACTCCAGTCAC -h /Users/pankaj/Downloads/anthrobot-replication/quant/fastp/D1_P2_ALI_Culture_Replicate_2.html -j /Users/pankaj/Downloads/anthrobot-replication/quant/fastp/D1_P2_ALI_Culture_Replicate_2.json -w 4 
+fastp v1.4.0, time used: 28 seconds

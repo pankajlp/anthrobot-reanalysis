@@ -1,0 +1,32 @@
+Read1 before filtering:
+total reads: 15618927
+total bases: 1577511627
+Q20 bases: 1557740951(98.7467%)
+Q30 bases: 1522672316(96.5237%)
+Q40 bases: 0(0%)
+
+Read1 after filtering:
+total reads: 15553931
+total bases: 1567234888
+Q20 bases: 1549677896(98.8797%)
+Q30 bases: 1515680899(96.7105%)
+Q40 bases: 0(0%)
+
+Filtering result:
+reads passed filter: 15553931
+reads failed due to low quality: 38704
+reads failed due to too many N: 967
+reads failed due to too short: 6909
+reads failed due to adapter dimer: 18416
+reads with adapter trimmed: 237882
+bases trimmed due to adapters: 4584245
+reads with polyX in 3' end: 78279
+bases trimmed in polyX tail: 2155300
+
+Duplication rate (may be overestimated since this is SE data): 54.2808%
+
+JSON report: /Users/pankaj/Downloads/anthrobot-replication/quant/fastp/C5_P2_Day_0_Bots_Replicate_2.json
+HTML report: /Users/pankaj/Downloads/anthrobot-replication/quant/fastp/C5_P2_Day_0_Bots_Replicate_2.html
+
+fastp --stdin -o /Users/pankaj/Downloads/anthrobot-replication/quant/tmp/SRR31281592/trimmed.fastq.gz --trim_poly_x --adapter_sequence GATCGGAAGAGCACACGTCTGAACTCCAGTCAC -h /Users/pankaj/Downloads/anthrobot-replication/quant/fastp/C5_P2_Day_0_Bots_Replicate_2.html -j /Users/pankaj/Downloads/anthrobot-replication/quant/fastp/C5_P2_Day_0_Bots_Replicate_2.json -w 4 
+fastp v1.4.0, time used: 26 seconds

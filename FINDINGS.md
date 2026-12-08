@@ -55,10 +55,11 @@ use it for this question.
 ## 4. Design caveats
 - **Only 13 of the 22 GEO samples have counts.** SRA lists 22 runs, but the passage-4 progenitor and Day-0
   samples are missing from the counts matrix and the lab report. The paper's own data statement says
-  "available upon request" and gives no accession.
+  "available upon request" and gives no accession. *Section 8 re-quantifies all 22 from the raw reads.*
 - Group sizes are small: 3 progenitors, 3 Day-0 bots, and 2 Day-10 bots. No Day-25 RNA was sequenced.
 - **Culture age (passage) overlaps with group.** All three Day-0 samples are passage 2. The progenitors are
-  one passage-2 sample and two passage-3 samples. The two effects cannot be separated.
+  one passage-2 sample and two passage-3 samples. The two effects cannot be separated *in the 13 samples.*
+  With all 22 they can, and passage turns out not to matter much (section 8).
 - Dropping the deepest-sequenced sample (C6, 104M reads, 3–4× the others) changes nothing important. The
   Day-0 vs progenitor DEGs go from 8,971 to 8,602 and every named gene keeps its direction.
 
@@ -167,6 +168,82 @@ org.Hs.eg.db (5,392 sets).
 So the enrichment does show a patterning signal, but it comes from motile-cilia genes. It is not evidence
 of an embryonic patterning program. Caveat: this is fgsea, not clusterProfiler, and the GO annotation
 release differs from the lab's, so NES values won't match theirs exactly.
+
+## 8. All 22 samples, re-quantified from the raw reads
+Scripts: `quant/build_ref.sh`, `quant/run_quant.sh` (per run: `quant/quant_one.sh`) and `full22.R`. Outputs
+are in `out/full22_*.csv` and `out/full22.log`. Per-sample kallisto and fastp logs are in `quant/`.
+
+I downloaded all 22 runs from SRA (NCBI's AWS mirror; every file passed `vdb-validate`) and processed them the
+way the lab report says: fastp with the same adapter and polyX trimming, then kallisto with
+`-b 0 --single -l 180 -s 20 --rf-stranded` on an Ensembl 110 cDNA+ncRNA index, summed to genes as tximport
+does. Differences from the lab: kallisto 0.52.0 instead of 0.50.1, and fastp 1.4.0 instead of 0.23.4.
+
+**SRA holds only half the reads.** The lab report says each sample was sequenced on two lanes and the lanes
+were concatenated. Every SRA run holds one lane. For all 13 samples in both sets, our counts are 0.50 of
+the lab's (0.501–0.503).
+
+**The re-quantification matches the lab's at half depth.** Per-sample logCPM correlates with the lab's
+counts at r = 0.992–0.998. Run on our counts for the same 13 samples, the lab pipeline gives Day-0 vs
+progenitor fold changes that correlate with those from the lab's counts at r = 0.983. Every named gene keeps
+its direction. There are fewer DEGs (7,953 against 8,971), as expected at half the depth.
+
+**The design with all 22 samples:**
+| | P1 | P2 | P3 | P4 |
+|---|---|---|---|---|
+| Progenitors | | 2 | 3 | 2 |
+| Day-0 bots | | 3 | | 3 |
+| Day-10 bots | | 2 | | 2 |
+| ALI | | 3 | | |
+| Bridge bots | 1 | | 1 | |
+
+Passage 2 and passage 4 each have progenitors, Day-0 bots and Day-10 bots. This gives two independent
+replicate experiments.
+
+**Passage does not explain the bot effect, which counts in the paper's favor.** The Day-0 vs progenitor
+change was analysed separately in passage 2 and in passage 4:
+- The fold changes correlate at r = 0.874 across 20,601 genes.
+- 4,782 genes are DEGs in both passages, and 4,774 of them go the same way.
+- Adjusting the 22-sample model for passage changes the DEG count only slightly (8,143 → 7,904).
+
+| Analysis | Day-0 vs progenitor DEGs (FDR < 0.05, \|log2FC\| > 1) |
+|---|---|
+| Lab counts, 13 samples | 8,971 |
+| Our counts, same 13 | 7,953 |
+| Our counts, all 22 | 8,143 |
+| All 22, adjusted for passage | 7,904 |
+| Passage 2 only (2 vs 3) | 6,872 |
+| Passage 4 only (2 vs 3) | 6,339 |
+
+**The named genes, all 22 samples, passage-adjusted.** Values are log2FC with FDR in brackets. The last two
+columns are the independent within-passage tests of Day 0 vs progenitors.
+| Gene | Paper, D0 vs Prog | D0 vs Prog | Paper, D0→D10 | D0→D10 | P2 only | P4 only |
+|---|---|---|---|---|---|---|
+| FOXA1 | up | +2.83 (1e-12) ✓ | no change | +0.16 (0.29) ✓ | +3.16 | +2.51 |
+| FOXA2 | up | **−6.59 (3e-9) ✗** | no change | **+2.68 (2e-4) ✗** | −7.50 | −5.56 |
+| FOXC1 | up | +2.81 (8e-9) ✓ | down | −0.32 (0.25) ✗ n.s. | +2.73 | +2.87 |
+| BMP7 | up | +4.48 (2e-7) ✓ | down | −2.26 (4e-4) ✓ | +5.27 | +3.55 |
+| HESX1 | up | +1.00 (0.007) ✓ weak | further up | +0.33 (0.33) ✗ | +1.24 (0.06) | +0.64 (0.42) |
+| FOXP2 | not yet up | **+2.37 (1e-6) ✗** | up | +0.28 (0.41) ✗ n.s. | +2.13 | +2.58 |
+| SHH | not up | +1.07 (0.15) ✓ | up | +3.93 (2e-5) ✓ | +0.22 | +2.03 (0.27) |
+
+- **FOXA2 goes down in both passages independently** (−7.5 and −5.6). With the full data it then rises
+  significantly from Day 0 to Day 10, so the paper's "no change" also fails. It does not get back to
+  progenitor levels.
+- FOXP2 is already up at Day 0 in both passages, and its further rise to Day 10 is no longer significant.
+- HESX1 is weak: it is not significant in the passage-4 experiment, and it does not keep rising.
+- The Day-10 decline of FOXC1 is not significant once passage is in the model (the group-only model gives
+  FDR = 0.049).
+- **With all 22 samples, 8 of the 14 direction claims hold** (11 of 14 on the 13 GEO samples). FOXA1, FOXC1,
+  BMP7 and SHH at Day 0 and BMP7 and SHH at Day 10 hold up well. HESX1 at Day 0 and FOXA1's flat Day-10
+  profile also hold. The failures are FOXA2 (both claims), FOXP2 (both), and HESX1 and FOXC1 at Day 10.
+
+**The other results do not change.**
+- **Overlap with ALI:** 60% of the up-genes and 56% of the down-genes are shared with ALI differentiation,
+  and the fold changes correlate at r = 0.75 (passage-adjusted). That is stronger than with 13 samples
+  (57%, r = 0.70).
+- **Ancient genes:** "all-life" genes are *depleted* among the Day-0 up-genes in every analysis: OR 0.77
+  (all 22), 0.79 (passage-adjusted), 0.76 (passage 2 only) and 0.80 (passage 4 only), with p ≤ 0.003
+  each time. The share is 12.3–12.9% against a 15.3% background.
 
 ## Not checked
 - The Reactome and GTRD enrichment results. The lab ran these as well, but the paper makes no specific claims from them.

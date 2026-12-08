@@ -1,0 +1,32 @@
+Read1 before filtering:
+total reads: 15284171
+total bases: 1543701271
+Q20 bases: 1525735724(98.8362%)
+Q30 bases: 1492872026(96.7073%)
+Q40 bases: 0(0%)
+
+Read1 after filtering:
+total reads: 15230472
+total bases: 1534201230
+Q20 bases: 1518040172(98.9466%)
+Q30 bases: 1486068141(96.8627%)
+Q40 bases: 0(0%)
+
+Filtering result:
+reads passed filter: 15230472
+reads failed due to low quality: 31349
+reads failed due to too many N: 968
+reads failed due to too short: 5030
+reads failed due to adapter dimer: 16352
+reads with adapter trimmed: 272024
+bases trimmed due to adapters: 4845799
+reads with polyX in 3' end: 69384
+bases trimmed in polyX tail: 1768325
+
+Duplication rate (may be overestimated since this is SE data): 56.0792%
+
+JSON report: /Users/pankaj/Downloads/anthrobot-replication/quant/fastp/A3_P4_Progenitor_Cells_Replicate_1.json
+HTML report: /Users/pankaj/Downloads/anthrobot-replication/quant/fastp/A3_P4_Progenitor_Cells_Replicate_1.html
+
+fastp --stdin -o /Users/pankaj/Downloads/anthrobot-replication/quant/tmp/SRR31281595/trimmed.fastq.gz --trim_poly_x --adapter_sequence GATCGGAAGAGCACACGTCTGAACTCCAGTCAC -h /Users/pankaj/Downloads/anthrobot-replication/quant/fastp/A3_P4_Progenitor_Cells_Replicate_1.html -j /Users/pankaj/Downloads/anthrobot-replication/quant/fastp/A3_P4_Progenitor_Cells_Replicate_1.json -w 4 
+fastp v1.4.0, time used: 24 seconds

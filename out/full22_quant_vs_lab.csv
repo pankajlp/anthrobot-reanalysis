@@ -1,0 +1,14 @@
+"sample","lab_Mcounts","ours_Mcounts","ratio","r_logCPM_expressed"
+"A1_P2_Progenitor_Cells_Replicate_1",32.2,16.1,0.502,0.9944
+"A4_P2_Day_0_Bots_Replicate_1",29.2,14.7,0.502,0.9937
+"A6_P2_Day_10_Bots",30.1,15.1,0.502,0.9944
+"A7_P4_Day_10_Bots",36.6,18.4,0.502,0.9946
+"B2_P1_Day_10_Bridge_Bots",32.4,16.3,0.502,0.9949
+"B3_P3_Day_10_Bridge_Bots",25.9,13,0.501,0.9942
+"B7_P2_ALI_Culture_Replicate_1",31.9,16,0.501,0.9945
+"C2_P3_Progenitor_Cells_Replicate_2",25.4,12.7,0.502,0.9937
+"C3_P3_Progenitor_Cells_Replicate_3",25.6,12.9,0.502,0.9936
+"C5_P2_Day_0_Bots_Replicate_2",27.1,13.6,0.503,0.9942
+"C6_P2_Day_0_Bots_Replicate_3",103.7,52.2,0.503,0.998
+"D1_P2_ALI_Culture_Replicate_2",31.6,15.9,0.502,0.9945
+"D2_P2_ALI_Culture_Replicate_3",22.8,11.5,0.502,0.9919

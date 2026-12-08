@@ -1,0 +1,14 @@
+{
+	"n_targets": 275741,
+	"n_bootstraps": 0,
+	"n_processed": 15594304,
+	"n_pseudoaligned": 12977606,
+	"n_unique": 3148205,
+	"p_pseudoaligned": 83.2,
+	"p_unique": 20.2,
+	"kallisto_version": "0.52.0",
+	"index_version": 13,
+	"k-mer length": 31,
+	"start_time": "Tue Dec  8 14:18:03 2026",
+	"call": "kallisto quant -i /Users/pankaj/Downloads/anthrobot-replication/ref/Homo_sapiens.GRCh38.cdna.ncrna.idx -o /Users/pankaj/Downloads/anthrobot-replication/quant/kallisto/B3_P3_Day_10_Bridge_Bots -b 0 -t 4 --single -l 180 -s 20 --rf-stranded /Users/pankaj/Downloads/anthrobot-replication/quant/tmp/SRR31281582/trimmed.fastq.gz"
+}
